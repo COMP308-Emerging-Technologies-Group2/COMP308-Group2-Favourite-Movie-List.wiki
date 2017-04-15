@@ -29,4 +29,4 @@
 | 7.1  | passed   | feature/profile| tap on profile menu item| profile gets displayed| |
 | 7.2  | passed   | feature/profile| edit profile data| profile data gets updated| |
 | 8.1 | passed   | feature/episodes| tap on episodes if TV| episode list gets displayed| |
-| 7.2  | passed   | feature/episodes| tap on episode |episode details gets displayed| |
+| 8.2  | passed   | feature/episodes| tap on episode |episode details gets displayed| |
